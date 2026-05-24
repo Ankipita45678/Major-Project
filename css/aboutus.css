@@ -1,0 +1,980 @@
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* About Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+.about-section {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background: url('https://www.ft.com/__origami/service/image/v2/images/raw/http%3A%2F%2Fcom.ft.imagepublish.upp-prod-eu.s3.amazonaws.com%2F187212c0-7b3b-11ea-bd25-7fd923850377?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay effect */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Content class */
+.content {
+    position: relative;
+    z-index: 2;
+    /* background: url('brush-effect.png') center/contain no-repeat; */
+    padding: 20px 40px;
+}
+
+.content h1 {
+    font-size: 7rem;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+.content p {
+    font-size: 2rem;
+    margin-top: 5px;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* Research Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+
+.research-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 30px ;
+
+}
+/* Research Container */
+.research-container {
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    background: white;
+    padding: 60px;
+    border-radius: 15px;
+}
+
+/* image container (Left Side Images) */
+.image-container {
+    position: relative;
+    width: 450px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Image Styles */
+.floating-image {
+    width: 230px;
+    border-radius: 20px;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: absolute;
+}
+
+/* Image 1 - Moves Up */
+.img1 {
+    top: 10px;
+    left: 0;
+    width: 280px;
+    animation: moveUp 3s infinite alternate ease-in-out;
+}
+
+/* Image 2 - Moves Down */
+.img2 {
+    bottom: 10px;
+    right: 0;
+    height: 200px;
+    width: auto;
+    animation: moveDown 3s infinite alternate ease-in-out;
+}
+
+/* Dot Design */
+.dot-design {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(rgb(0, 0, 0) 20%, transparent 1%);
+    z-index: 1000;
+    background-size: 14px 14px;
+    opacity: 0.3;
+}
+
+/* First Dot Design */  
+.dot1 {
+    top: 20px;
+    left: -90px;
+}
+
+/* Second Dot Design */
+.dot2 {
+    bottom: -60px;
+    right: -30px;
+}
+
+/* Floating Animations */
+@keyframes moveUp {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes moveDown {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(15px);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .image-container {
+        width: 300px;
+        height: 350px;
+    }
+
+    .floating-image {
+        width: 160px;
+    }
+
+    .dot-design {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* Text Container (Right Side - Content) */
+
+.text-container {
+    width: 60%;
+    padding-left: 60px;
+}
+
+.text-container h5 {
+    color: #036f7b;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+    font-family:'Times New Roman', Times, serif
+}
+
+.text-container h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-container p {
+    font-size: 18px;
+    color: #444;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Research Info Box (Right Side - Content) */
+.research-info {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.info-box {
+    flex: 1;
+    text-align: center;
+}
+
+.info-box a {
+    display: inline-block;
+}
+
+.info-box img {
+    width: 60px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.info-box img:hover {
+    transform: scale(1.1);
+}
+
+.info-box h4 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.info-box p {
+    font-size: 16px;
+    color: #00143f;
+}
+
+/* Floating Animation */
+@keyframes floatAnimation {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-40px);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .research-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px;
+    }
+
+    .image-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    .text-container {
+        width: 100%;
+        padding: 0;
+    }
+
+    .static-image {
+        position: relative;
+    }
+
+    .floating-image {
+        position: relative;
+        animation: none;
+    }
+
+    .dot-design {
+        width: 120px;
+        height: 120px;
+    }
+
+    .info-box img {
+        width: 50px;
+    }
+
+    .info-box h4 {
+        font-size: 20px;
+    }
+
+    .info-box p {
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* Research Topic (Steps) Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+
+/* Research Steps Section */
+.research-steps {
+    position: relative;
+    text-align: center;
+    padding: 100px 0;
+    overflow: hidden;
+    background-color: #afe8ef42;
+}
+
+/* Network Background (Dots & Lines) */
+.network-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.shutterstock.com/image-vector/mesh-texture-fishing-nets-seamless-600nw-2461912739.jpg') repeat;
+    opacity: 0.15;
+    z-index: -1;
+}
+
+/* Research Topic Heading */
+.content h5 {
+    color: teal;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.content h2 {
+    font-size: 38px;
+    font-weight: bold;
+    color: #222;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Steps Container */
+.steps-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    gap: 140px;
+    position: relative;
+}
+
+/* Step Box */
+.step {
+    position: relative;
+    text-align: center;
+    width: 200px;
+    z-index: 1;
+}
+
+/* Position Alternating Steps */
+.step-up {
+    transform: translateY(-70px);
+}
+
+.step-down {
+    transform: translateY(30px);
+}
+
+/* Step Image Placeholder */
+.step-img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Individual Background Colors */
+.img11 {
+  background-image: url('https://fishlab.com/wp-content/uploads/2017/09/Measuring-the-pH-of-fish-tank-water-with-pH-test.jpg');
+}
+.img22 {
+    background-image: url("https://img.freepik.com/premium-photo/medical-healthcare-research-development-concept-doctor-hospital-lab-with-science-health_660230-158092.jpg")
+}
+.img33 {
+    background-image: url(https://media.istockphoto.com/id/498015026/photo/flask-in-scientist-hand-and-test-tubes-in-rack.jpg?s=612x612&w=0&k=20&c=CljTbnNjJLrpc-3iOFo4LKxs1ojZyebUxK0dguYGFHU=);
+}
+.img44 {
+    background-image: url(https://media.istockphoto.com/id/1460099874/photo/nurse-checking-on-a-patient.jpg?s=612x612&w=0&k=20&c=Nc1xxXBioaZDooQynLqPAcSAI5TPtBPd89D5XfwTCy0=);
+}
+
+/* Step Number Circle */
+.step-circle {
+    position: absolute;
+    top: -25px;
+    left: 80%;
+    transform: translateX(-50%);
+    background: teal;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    font-size: 14px;
+}
+
+/* Step Description */
+.step p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .connecting-line {
+        display: none;
+    }
+
+    .steps-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .step {
+        width: 100%;
+    }
+
+    .step-up,
+    .step-down {
+        transform: none;
+    }
+
+    .step-img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .step-circle {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* Video Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+.video-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+
+/* Video Container */
+.video-container {
+    position: relative;
+    width: 1000px;
+    height: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Background Image */
+.video-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('https://qupapp.com/admin/upload_data/blogs_image/87079463d7f989ae65f6cf5537946856.jpg') center/cover no-repeat;
+    filter: brightness(50%);
+    transition: 0.3s ease-in-out;
+}
+
+/* Play Button */
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Play Button Circle */
+.circle {
+    width: 80px;
+    height: 80px;
+    background: rgb(255, 0, 0);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+/* Play Button Triangle */
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 20px solid white;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    transition: 0.3s ease;
+}
+
+/* Hover Effects */
+.play-button:hover .circle {
+    background: rgb(2, 96, 111);
+    transform: scale(1.1);
+}
+
+/* Video Text */
+.video-text {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(8, 166, 205);
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Hide Background When Video Plays */
+.video-container.playing .video-bg,
+.video-container.playing .play-button {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* Services Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+.services {
+    padding: 20px 20px;
+    width: 90%;
+    margin: 0 auto;  /* Centers it horizontally */
+}
+/* Services Header Section */
+.services-header h5 {
+    color: teal;
+    font-size: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 10px;
+}
+
+.services-header h2 {
+    font-size: 38px;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Services Container */
+.services-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Service Card */
+.service-card {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(5, 206, 224, 0.269);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden; /* Ensures icon stays within the card */
+}
+
+/* Service Card Hover Effect */
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Service Card Image */
+.service-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 20px;
+    display: block;
+}
+
+/* Service Icon */
+.service-icon {
+    position: relative;
+    bottom: 40px; /* Moves it over the bottom of the image */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(115, 232, 232);
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1; /* Ensures it's above the image */
+    border: 5px solid white; /* Adds a border for better visibility */
+}
+
+/* Icon Image */
+.service-icon img {
+    width: 30px;
+    height: 30px;
+}
+
+.service-icon:hover{
+    background-color: #012022;
+}
+
+/* Service Title */
+.service-card h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Service Description */
+.service-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 10px 0 15px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Read More Button */
+.read-more {
+    background: #c6e4ed;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.read-more:hover {
+    background: #016067;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .services-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .service-card {
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* Number Couter Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+
+/* Counter Section */
+.counter-section {
+    position: relative;
+    background: url(https://www.hshs.org/getmedia/0a1bef25-fe2f-4104-a167-74a2d2e87108/imaging-lab-tech-01.jpg?width=700&height=450&ext=.jpg    ) center/cover no-repeat;
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+/* Dark Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.756);
+}
+
+/* Counter Container */
+.counter-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+    position: relative;
+    height: auto;
+    z-index: 1;
+}
+
+/* Counter Box */
+.counter-box {
+    text-align: center;
+}
+
+.counter-box i {
+    font-size: 80px;
+    color: #00e6e6;
+    margin-bottom: 10px;
+}
+
+.counter-box h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin: 5px 0;
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+}
+
+.counter-box p {
+    font-size: 20px;
+    opacity: 0.9;
+    font-family: "Nunito", sans-serif;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .counter-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* Team Member Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+
+/* Team Section */
+.team {
+    padding: 60px 20px;
+}
+
+/* Header Section */
+.team-header h5 {
+    color: teal;
+    font-size: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.team-header h2 {
+    font-size: 38px;
+    font-weight: bold;
+    color: #222;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Team Container */
+.team-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Team Card */
+.team-card {
+    text-align: center;
+    width: 400px;
+    height: 370px;
+    position: relative;
+}
+
+/* Team Image */
+.team-img {
+    width: 300px;
+    height: 350px; /* Increased height for effect */
+    border-radius: 180px 180px  0; /* Rounded top, flat bottom */
+    overflow: hidden;
+    margin: 0 auto;
+    background: #e0e0e0;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+/* Image Inside the Container */
+.team-img img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    position: relative;
+    /* bottom: 0; Ensures the image aligns well */
+}
+
+.team-img::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.487); /* Black overlay */
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Show Overlay on Hover */
+.team-img:hover::after {
+    opacity: 1;
+}
+
+/* Team Info Card */
+.team-info {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+.team-card:hover .team-info {
+    transform: translateX(-50%) translateY(-10px);
+}
+
+/* Team Name */
+.team-info h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+    margin: 0;
+}
+
+/* Team Role */
+.team-info p {
+    font-size: 14px;
+    color: #666;
+    margin: 5px 0 10px;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-icons a {
+    color: #666;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: teal;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .team-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .team-card {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+/* CTA Section (Book Free Sampling Section */
+/*  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  */
+
+
+/* Call to Action Section */
+.cta-section {
+    background: #061c43 url('https://img.freepik.com/free-vector/gradient-connection-background_23-2150462050.jpg') center/cover no-repeat; 
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px;
+    height: 200px;
+}
+/* CTA Heading */
+.cta-content h2 {
+    font-size: 38px;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CTA Button */
+.cta-button .btn {
+    background: #036f7b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+/* Hover Effect */
+.cta-button .btn:hover {
+    background: #001612;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cta-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .cta-button {
+        margin-top: 20px;
+    }
+}

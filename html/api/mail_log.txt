@@ -1,0 +1,57 @@
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+Email sent to: ankandaw.24@gmail.com
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+Email sent to: ankandaw.24@gmail.com
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+Email sent to: ankandaw.24@gmail.com
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+Email sending failed: SMTP Error: Could not authenticate.
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+Email sending failed: SMTP Error: data not accepted. SMTP server error: DATA command failed Detail: Temporary System Problem. Try again later (10). For more information,
+go to
+ https://support.google.com/a/answer/3221692 d2e1a72fcca58-74890083065sm11639706b3a.73 - gsmtp
+ SMTP code: 421 Additional SMTP info: 4.3.0
+=== Script started ===
+Raw input: {"email":"ankandaw.24@gmail.com","name":"Soumabrata Sain","message":"12121"}
+Email sending failed: SMTP Error: data not accepted. SMTP server error: DATA command failed Detail: Temporary System Problem. Try again later (10). For more information,
+go to
+ https://support.google.com/a/answer/3221692 41be03b00d2f7-b2fe1639fe0sm11675446a12.14 - gsmtp
+ SMTP code: 421 Additional SMTP info: 4.3.0
+Email sending failed: SMTP Error: data not accepted. SMTP server error: DATA command failed Detail: Temporary System Problem. Try again later (10). For more information,
+go to
+ https://support.google.com/a/answer/3221692 41be03b00d2f7-b2fe168a4b2sm11658190a12.61 - gsmtp
+ SMTP code: 421 Additional SMTP info: 4.3.0
+Email sent to: ankandaw.24@gmail.com
+Email sent to: ankandaw.24@gmail.com
+Email sent to: ankandaw.24@gmail.com
+Email sent to: ankandaw.24@gmail.com
+=== Script started ===
+Raw input: {"email":"arpita.maitra2005@gmail.com","name":"Arpita Maitra","message":"Helloo everyone"}
+Email sent to: arpita.maitra2005@gmail.com
+=== Script started ===
+Raw input: {"email":"arpita.maitra2005@gmail.com","name":"Arpita Maitra","message":"ll"}
+=== Script started ===
+Raw input: {"email":"arpita.maitra2005@gmail.com","name":"Arpita Maitra","message":"ll"}
+Email sent to: arpita.maitra2005@gmail.com
+Email sent to: arpita.maitra2005@gmail.com
+=== Script started ===
+Raw input: {"email":"arpita.maitra2005@gmail.com","name":"Arpita Maitra","message":"Hello guyz , how ar u"}
+Email sent to: arpita.maitra2005@gmail.com
+=== Script started ===
+Raw input: {"email":"srabanikar05@gmail.com","name":"Srabani kar","message":"Hello helloo helooooooooooo"}
+Email sent to: srabanikar05@gmail.com

@@ -1,0 +1,104 @@
+/* =============================== */
+/* Styling for Doctor Registration Page */
+/* =============================== */
+body {
+
+    font-family: Arial, sans-serif;
+}
+
+#doctorRegistrationForm {
+    width: 100%;
+    padding: 40px;
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* Form Labels */
+#doctorRegistrationForm label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #003366;
+}
+
+/* Input, Select, Textarea Fields */
+#doctorRegistrationForm input[type="text"],
+#doctorRegistrationForm input[type="email"],
+#doctorRegistrationForm input[type="password"],
+#doctorRegistrationForm input[type="date"],
+#doctorRegistrationForm input[type="file"],
+#doctorRegistrationForm select,
+#doctorRegistrationForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Textarea Specific */
+#doctorRegistrationForm textarea {
+    resize: vertical;
+}
+
+/* Submit Button */
+#doctorRegistrationForm button[type="submit"] {
+    width: 100%;
+    background: linear-gradient(to right, #3d8d40, #144917);
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Button Hover Effect */
+#doctorRegistrationForm button[type="submit"]:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+
+.btn {
+    width: 95%;
+    justify-content: center;
+    padding: 14px 24px;
+    background: linear-gradient(to right, #1a74c4, #094181);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease, transform 0.2s ease;
+    text-align: center;
+}
+.btn-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: center;
+}

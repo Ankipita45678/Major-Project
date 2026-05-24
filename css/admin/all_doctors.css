@@ -1,0 +1,124 @@
+
+
+.container1 {
+    max-width: 100%;         /* Ensure it takes up full width */
+    margin: 0 auto;          /* Center the container */
+    padding: 0 10px;         /* Add padding for spacing */
+    display: flex;           /* Use flexbox to align items */
+    flex-wrap: wrap;         /* Ensure items wrap properly */
+    overflow-x: hidden;      /* Prevent horizontal overflow */
+    justify-content: center; /* Center items inside the container */
+}
+
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit);
+    gap: 20px;
+    margin-top: 10px;
+    max-width: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+
+.doctor-card {
+    background: rgba(255, 255, 255, 0.438);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 15px #00bfffd9;
+    
+    text-align: center;
+    margin: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.doctor-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px #0472d8b4;
+    background: rgba(255, 255, 255, 0.842);
+}
+
+.doctor-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 2px solid #00aaff;
+}
+
+.doctor-card h3 {
+    margin: 10px 0 5px;
+    color: #0b4058;
+}
+
+.doctor-card p {
+    font-size: 14px;
+    margin: 4px 0;
+    color: #363636;
+}
+
+.department-section {
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.department-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-left: 6px solid #1a74c4;
+    padding-left: 12px;
+    color: #094181;
+}
+
+.delete-btn {
+    background-color: #8a0e00;  /* red */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    margin-top: 10px;
+    width: 50%;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b; /* darker red */
+}
+
+
+.id-box {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 5px 5px 10px 0;
+    font-size: 14px;
+    background-color: #f0f0f0;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    color: #333;
+    font-weight: 500;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.doctor-id {
+    background-color: #e6f7ff;
+    border-color: #91d5ff;
+    color: #0050b3;
+}
+
+.user-id {
+    background-color: #fff7e6;
+    border-color: #ffe58f;
+    color: #ad6800;
+}

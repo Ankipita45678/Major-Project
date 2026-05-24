@@ -1,0 +1,90 @@
+/* Container1 holds all dashboard sections */
+.container1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: linear-gradient(to right, #00292c, #00093a);
+    display: flex;
+    height: 100vh;
+    margin: 0;
+}
+
+
+header1 {
+    background: rgba(255, 255, 255, 0.308)!important;
+    box-shadow: rgba(71, 71, 71, 0.185)px rgba(0, 0, 0, 0.1) !important;
+    border-right: 4px solid rgb(0, 192, 192);
+    color: rgb(0, 255, 255) !important;
+}
+
+
+
+
+
+/* Each dashboard section card */
+.dashboard-section {
+    background-color: #ffffff38;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 1px 5px rgba(0, 183, 255, 0.253);
+    overflow: hidden;
+}
+
+
+
+/* Section titles */
+.dashboard-section h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #f4ffe1;
+}
+
+/* Table scroll wrapper */
+/* Department table scroll container */
+.table-container {
+    overflow-x: auto;
+    overflow-y: auto;
+    max-height: 300px;  /* Adjust as needed */
+    border: 1px solid #85858500;
+    border-radius: 4px;
+}
+
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 400px;
+    color: #f1edda;
+}
+
+thead {
+    background-color: #176294;
+    color: #fff;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #003c7534;
+    color: #ffffff;
+}
+
+/* Canvas styling */
+canvas {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 320px;
+}

@@ -1,0 +1,92 @@
+/* ================================
+   Form Styling
+================================== */
+body {
+
+    font-family: Arial, sans-serif;
+}
+.form-section {
+    background-color: #ffffff28;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-section h3 {
+    margin-top: 0;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Style specific to the Add Department form button */
+.add-department-btn {
+    background-color: #2980b9;
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+/* ================================
+   Table Styling
+================================== */
+.table-section {
+    margin-top: 30px;
+    background-color: #ffffff28;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding:20px;
+}
+.table-section h3 {
+    margin-top: 0;
+    padding: 5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff2d;
+    
+}
+
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background-color: #173e58;
+    color: white;
+}
+
+.actions button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.actions .edit {
+    background-color: #d48301;
+}
+
+.actions .delete {
+    background-color: #c01300;
+}
+.actions .save {
+    background-color: #05791e;
+}
+
+.actions .cancel {
+    background-color: #b600e4;
+}

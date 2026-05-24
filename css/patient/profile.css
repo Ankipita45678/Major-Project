@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+.profile-wrapper {
+    max-width: 100%;
+    margin: 20px auto;
+    background: #ffffff00;
+
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #111827;
+}
+
+/* Card section styles */
+.profilee-section {
+    background: #ffffffb6;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px 30px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02);
+    position: relative;
+    transition: box-shadow 0.3s ease;
+    margin-bottom: 30px;
+}
+
+
+.profilee-section h3 {
+    margin: 0 0 20px;
+    font-size: 22px;
+    color: #1f2937;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 10px;
+
+}
+
+
+/* Profile image upload */
+.profile-photo-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 10px;
+}
+
+.profile-photo-section img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #d1d5db;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.profile-photo-section img:hover {
+    transform: scale(1.05);
+}
+
+.profile-photo-section input[type="file"] {
+    font-size: 14px;
+    color: #374151;
+}
+
+/* Form inputs */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    padding: 14px 20px;
+    background: linear-gradient(to right, #3b82f6, #2563eb);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.25s ease-in-out;
+    width: 100%;
+}
+
+button[type="submit"]:hover {
+    background: linear-gradient(to right, #1e40af, #1d4ed8);
+}
+
+#statusMessage {
+    text-align: center;
+    font-weight: 500;
+    margin-top: 10px;
+    font-size: 15px;
+    color: #2563eb;
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+    .profile-photo-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+.copy-label {
+    display: inline-block;
+    padding: 8px 10px;
+    margin: 5px;
+    border: 1px solid;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, border-color 0.3s;
+    user-select: none;
+}
+
+.patient-id {
+    background-color: #e6f7ff;
+    border-color: #91d5ff;
+    color: #003ba8;
+}
+
+.user-id {
+    background-color: #fff7e6;
+    border-color: #fad351;
+    color: #a36200;
+}
+
+.copy-label:hover {
+    filter: brightness(0.95);
+}

@@ -1,0 +1,300 @@
+/* -------------------------------------------------
+   GENERAL STYLES
+--------------------------------------------------*/
+body {
+    background-image: url('../images/Login.jpg');
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* -------------------------------------------------
+   CONTAINERS
+--------------------------------------------------*/
+.container {
+    display: flex;
+    width: 90%;
+    background: linear-gradient(to right, #cceeffb2, #99ddffad);
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 30px auto;
+}
+
+.container1 {
+    display: flex;
+    width: 50%;
+    background: linear-gradient(to right, #cceeff6b, #99ddff56);
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 30px auto;
+}
+
+/* -------------------------------------------------
+   LOGIN SECTION
+--------------------------------------------------*/
+.login-box {
+    width: 90%;
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    margin: auto;
+}
+
+.login-box h2 {
+    color: #003366;
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    text-align: center;
+}
+
+/* Role Tabs */
+.tabs {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.tabs a {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.1s;
+    width: max-content;
+    color: white;
+}
+
+.tabs a.doctor {
+    background: linear-gradient(to right, #00b4d8, #0077b6);
+}
+.tabs a.admin {
+    background: linear-gradient(to right, #43aa8b, #2d6a4f);
+}
+.tabs a.patient {
+    background: linear-gradient(to right, #4d9de4, #357ce0);
+}
+.tabs a.staff {
+    background: linear-gradient(to right, #8d99ae, #2b2d42);
+}
+
+/* Active States */
+.tabs a.doctor.active {
+    border: 3px solid #ffb703;  /* Warm yellow - modern + energetic */
+    box-shadow: 0 0 8px rgba(255, 183, 3, 0.6);
+}
+
+.tabs a.admin.active {
+    border: 3px solid #06d6a0;  /* Bright mint green */
+    box-shadow: 0 0 8px rgba(6, 214, 160, 0.5);
+}
+
+.tabs a.patient.active {
+    border: 3px solid #357bfd;  /* Vivid blue */
+    box-shadow: 0 0 8px rgba(54, 129, 250, 0.5);
+}
+
+.tabs a.staff.active {
+    border: 3px solid #adb5bd;  /* Soft modern gray */
+    box-shadow: 0 0 8px rgba(173, 181, 189, 0.5);
+}
+
+/* General Styles */
+.tabs a {
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.tabs a:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+
+.tabs i {
+    margin-right: 8px;
+    font-size: 23px;
+    vertical-align: middle;
+}
+
+
+/* -------------------------------------------------
+   FORM INPUTS (SHARED)
+--------------------------------------------------*/
+.input-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.input-box label {
+    width: 100px;
+    font-size: 14px;
+    color: #003366;
+    font-weight: 750;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: right;
+    margin-bottom: 0;
+}
+
+.input-box input,
+.input-box select {
+    flex: 1;
+    padding: 12px 45px 12px 12px;
+    font-size: 16px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: rgba(255, 249, 249, 0.486);
+    color: #141313;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+    box-sizing: border-box;
+}
+
+.input-box input:focus,
+.input-box select:focus {
+    border-color: #00ccff;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.input-box i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #bbb;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.input-box.error input {
+    border: 1px solid #ccc;
+}
+
+.input-box p {
+    font-size: 12px;
+    color: red;
+    margin-top: 5px;
+}
+
+.input-box i.toggle-password {
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+/* -------------------------------------------------
+   REGISTER SECTION
+--------------------------------------------------*/
+.signup-box {
+    width: 90%;
+    padding: 40px;
+}
+
+.banner {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.banner h2 {
+    color: #003366;
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.illustration img {
+    width: 550px;
+    height: auto;
+    border-radius: 20px;
+    margin: 20px auto;
+}
+
+/* -------------------------------------------------
+   TERMS & CAPTCHA
+--------------------------------------------------*/
+.captcha,
+.terms {
+    margin-bottom: 15px;
+}
+
+.captcha input,
+.terms input {
+    margin-right: 5px;
+}
+
+/* -------------------------------------------------
+   BUTTON STYLES
+--------------------------------------------------*/
+.btn {
+    width: auto;
+    padding: 14px;
+    margin: auto;
+    font-size: 12px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    text-align: center;
+    background: linear-gradient(to right, #004a61, #00300e);
+    color: white;
+}
+
+.btn:hover {
+    background: linear-gradient(to right, #001f4e, #005240);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-signin {
+    background: linear-gradient(to right, #4caf50, #2e7d32);
+    color: white;
+}
+
+.btn-signin:hover {
+    background: linear-gradient(to right, #388e3c, #1b5e20);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* -------------------------------------------------
+   REGISTER/LOGIN LINKS
+--------------------------------------------------*/
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #024a92;
+}
+
+.register-link a {
+    color: #002b36;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

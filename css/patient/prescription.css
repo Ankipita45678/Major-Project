@@ -1,0 +1,139 @@
+
+  .container1 {
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+  }
+  
+  .heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #2a4365;
+  }
+  
+  .records-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  
+  
+  .record-card {
+    background: rgba(255, 255, 255, 0.301);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 15px rgba(0, 230, 247, 0.281);
+    transition: 0.3s ease;
+    border-left: 5px solid #0084ff;
+    width: 80%;
+
+  }
+  
+  .record-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  }
+  
+  .record-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .record-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2a4365;
+  }
+  
+  .record-type {
+    background-color: #bee3f8;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #2c5282;
+  }
+  
+  .record-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .doctor-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .doctor-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e2e8f0;
+  }
+  
+  .record-meta {
+    text-align: right;
+  }
+  
+  .department {
+    font-size: 0.9rem;
+    color: #4a5568;
+  }
+  
+  .download-btn {
+    margin-top: 10px;
+    display: inline-block;
+    background-color: #5eb96d;
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.7rem;
+    transition: background-color 0.2s ease;
+  }
+  
+  .download-btn:hover {
+    background-color: #007a15;
+  }
+
+
+  /* Badge Color Classes */
+.record-type {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: white;
+    font-weight: 600;
+    display: inline-block;
+  }
+  
+  .badge-prescription {
+    background-color: #2255df; /* Blue */
+  }
+  
+  .badge-report {
+    background-color: #832683; /* Green */
+  }
+  
+  .badge-test {
+    background-color: #ff8019; /* Orange */
+  }
+  
+  .badge-discharge {
+    background-color: #5d29c5; /* Purple */
+  }
+  
+  .badge-scan {
+    background-color: #ad2121; /* Red */
+  }
+  
+  .badge-other {
+    background-color: #3b3b3b; /* Gray */
+  }
+  

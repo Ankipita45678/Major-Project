@@ -1,0 +1,312 @@
+/* Container and Card */
+.scheduler-container {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.scheduler-card {
+    justify-content: center;
+    background: #ffffff00;
+    width: 100%;
+    border-radius: 30px;
+    padding: 35px 40px;
+    box-shadow: 0 4px 20px rgba(0, 136, 146, 0.226);
+    margin-top: 30px;
+}
+
+
+.scheduler-card1 {
+    background: #ffffff00;
+    width: 100%;
+    border-radius: 30px;
+    padding: 20px 20px;
+    box-shadow: 0 4px 20px rgba(0, 136, 146, 0.226);
+    margin: 30px auto ;
+
+}
+
+/* Header */
+.scheduler-card h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #3614ca;
+}
+
+/* Form Grid */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17%, 1fr));
+    gap: 20px;
+}
+
+/* Form Inputs */
+.form-pair {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #374151;
+}
+
+input[type="date"],
+select {
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #918e8e62;
+    border-radius: 8px;
+    background-color: #00d9ff05;
+    transition: border 0.2s ease;
+    
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+}
+
+/* Slot Info Box */
+.slot-info {
+    grid-column: 1 / -1;
+    background-color: #eff6ff86;
+    padding: 15px 18px;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #1e3a8a;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Primary Button */
+.primary-btn {
+    grid-column: 1 / -1;
+    background-color: #004242;
+    color: white;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin: 0 auto;
+    width: 10%;
+}
+
+.primary-btn:hover {
+    background-color: #042d9c;
+}
+
+/* Existing Slots Section */
+.existing-slots {
+    margin-top: 40px;
+}
+
+.existing-slots h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3614ca;
+    border-left: 4px solid #2563eb;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+/* Table */
+#slotTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    font-size: 14px;
+}
+
+#slotTable thead th {
+    background: #01478d;
+    color: #fefeff;
+    padding: 14px;
+    text-align: center;
+    font-weight: 600;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+#slotTable tbody tr {
+    background: #ffffff8a;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+#slotTable tbody tr:hover {
+    transform: scale(1.01);
+}
+
+#slotTable td {
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+    border-top: 1px solid #f3f4f66e;
+}
+
+#slotTable td:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+#slotTable td:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Action Buttons */
+.edit-btn,
+.delete-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s ease;
+}
+
+.edit-btn {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #2563eb;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+
+/* ========== NOTIFICATIONS ========== */
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 16px 26px;
+    min-width: 320px;
+    max-width: 520px;
+    background: #ffffff;
+    border-left: 6px solid #3b82f6;
+    color: #1f2937;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    font-family: 'Inter', sans-serif;
+    animation: slideDown 0.4s ease;
+    z-index: 9999;
+}
+
+.notification.success {
+    border-color: #10b981;
+}
+
+.notification.error {
+    border-color: #ef4444;
+}
+
+.notification.info {
+    border-color: #3b82f6;
+}
+
+@keyframes slideDown {
+    from { top: 0; opacity: 0; }
+    to { top: 20px; opacity: 1; }
+}
+
+
+/* Rounded corners */
+#slotTable td:first-child {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+#slotTable td:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* ========== TABLE BUTTONS ========== */
+#slotTable button {
+    padding: 8px 14px;
+    font-size: 13px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease-in-out;
+}
+
+.edit-btn {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #2563eb;
+    transform: translateY(-1px);
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+    transform: translateY(-1px);
+}
+
+/* ========== SAVE / CANCEL BUTTONS ========== */
+.save-btn, .cancel-btn {
+    padding: 6px 12px;
+    margin-left: 6px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+}
+
+.save-btn {
+    background-color: #10b981;
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #059669;
+}
+
+.cancel-btn {
+    background-color: #f87171;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background-color: #dc2626;
+}
+
+
+
+tr.parent-slot td {
+    padding: 10px;
+    background-color: #f8fa773b;
+    color: #390096;
+    font-weight: bold;
+}

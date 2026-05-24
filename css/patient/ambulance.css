@@ -1,0 +1,146 @@
+.container1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 35px;
+    border-radius: 20px;
+    margin: 10px auto;
+
+  }
+
+  .left {
+    width: 50%;
+    padding-right: 40px;
+  }
+  
+  .left h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #00212b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .left h2 {
+    color: #0387b3;
+    font-size: 20px;
+    margin-top: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  
+  .left p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-top: 20px;
+  }
+  
+  .btn-book {
+    background-color: #026a86;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+
+  }
+  
+  .btn-book:hover {
+    background-color: #010532;
+  }
+  
+  .or {
+    font-size: 18px;
+    color: #555;
+    margin-top: 15px;
+  }
+  
+  .call-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #2baeff;
+    border-radius: 10px;
+    padding: 15px;
+    width: fit-content;
+    color: #ff2b6b;
+    font-size: 20px;
+
+  }
+  
+  .call-box i {
+    margin-right: 10px;
+    color: #ff2b6b;
+  }
+  
+  /* New container to align BOOK NOW, OR, and Call side by side */
+  .action-container {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between the items */
+    margin-top: 30px;
+  }
+  
+
+
+  
+  .right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .right img {
+    width: 115%;
+    height: 500%;
+  }
+
+
+  .why-choose {
+    text-align: center;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    color: #00212b;
+  }
+  
+  .why-choose h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    position: relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  }
+  
+  .features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .feature-item {
+    max-width: 20%;
+    text-align: center;
+  }
+  
+  .feature-item img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+  }
+  
+  .feature-item p {
+    font-size: 16px;
+    color: #000000;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  

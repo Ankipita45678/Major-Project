@@ -1,0 +1,271 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+} 
+
+body {
+    background: linear-gradient(to right, #cdd4f4, #88b7fe);
+    display: flex;
+    height: 100vh;
+    margin: 0;
+}
+
+/*---------------------------------------*/
+/*  ✅Container Class */
+/*---------------------------------------*/
+
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh; /* Ensure full height */
+}
+
+
+
+/* Sidebar section *//* Sidebar section *//* Sidebar section */
+
+.sidebar {
+    position: fixed;  /* Keep the sidebar fixed on the left */
+    top: 0;
+    left: 0;
+    width: 200px;  /* Default width when open */
+    height: 100vh;
+    background: linear-gradient(to right, #102648, #11374a);
+    box-shadow: 2px 0px 5px rgba(3, 37, 232, 0.2);
+    transition: width 0.2s ease;  /* Smooth transition when resizing */
+    z-index: 1000;
+}
+
+.sidebar.collapsed {
+    width: 5%;  /* When collapsed, width is only 5% of the screen */
+}
+
+.sidebar .profile-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar .profile-section img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    transition: opacity 0.3s ease;
+}
+
+.sidebar.collapsed .profile-section img {
+    opacity: 0; /* Hide image when collapsed */
+}
+
+.sidebar.collapsed .profile-section p {
+    display: none;
+}
+
+.sidebar nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar nav ul li {
+    margin: 15px 0;
+}
+
+.sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #f8f8f8;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+    
+}
+
+.sidebar nav ul li a i {
+    font-size: 22px;
+    margin-right: 10px;
+    font-style: normal;
+}
+
+.sidebar.collapsed nav ul li a {
+    justify-content: center; /* Center icons when collapsed */
+}
+
+.sidebar.collapsed nav ul li a i {
+    font-size: 25px; /* Slightly increase icon size */
+}
+
+.sidebar.collapsed nav ul li a span {
+    display: none; /* Hide text labels */
+}
+
+.content {
+    transition: margin-left 0.3s ease;
+    margin: 10px; /* Default margin when sidebar is open */
+    padding: 20px;
+}
+
+.sidebar.collapsed + .content {
+    margin: 10px; /* Adjust content margin when sidebar is collapsed */
+}
+
+
+.sidebar .icon-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    align-items: center;
+}
+
+.sidebar .icon-container i {
+    font-size: 1.5rem;
+    color: #333;
+    margin: 20px 0;
+}
+
+.sidebar.collapsed .icon-container i {
+    font-size: 1rem;  /* Smaller icon size when collapsed */
+    margin: 10px 0;
+}
+
+
+
+/* Wrapper for Header and Content */
+.page-wrapper {
+    transition: margin-left 0.3s ease;
+    margin-left: 5%; /* Default margin for collapsed sidebar */
+    width: 95%; /* Adjust width accordingly */
+}
+
+/* When Sidebar is Expanded */
+.sidebar.expanded + .page-wrapper {
+    margin-left: 15%; /* Moves everything to the right when sidebar expands */
+    width: 95%;
+}
+
+/* Content */
+.content {
+    padding: 20px;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+/* When Sidebar Expands */
+.sidebar.expanded + .content {
+    margin-left: 1%;
+    width: calc(100% - 1%);
+}
+
+/* When Sidebar Collapses */
+.sidebar.collapsed + .page-wrapper,
+.sidebar.collapsed + .content {
+    margin-left: 1%;
+    width: calc(100% - 1%);
+}
+
+
+
+/* Profile section */
+.profile-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-section label {
+    cursor: pointer;
+}
+
+.profile-section img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-section p {
+    margin-top: 10px;
+    font-weight: bold;
+    color:#e3f5ff;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 15px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #f7f7f7;
+    color: #102648;
+}
+
+.icon1 {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+
+
+
+/* Content Class *//* Content Class *//* Content Class */
+
+/* Header Class */
+header1 {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background: #ffffff !important;
+    padding: 15px !important;
+    width: 100% !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1) !important;
+    border-radius: 0 30px 30px 0;
+    border-right: 4px solid rgb(20, 0, 136);
+    color: rgb(0, 34, 144) !important;
+    height: fit-content !important;
+}
+
+#toggleMenu {
+    font-size: 24px !important;
+    background: none !important;
+    border: none !important;
+    cursor: pointer !important;
+    color: #313030 !important;
+    padding: 0 !important;         /* Remove all padding */
+    box-sizing: content-box !important; /* Ignore padding from parent classes */
+}
+
+
+
+
+
+
+
+/* breadcrumb class */
+.breadcrumb {
+    font-size: 18px;
+    color: #7b6f6f;
+    margin-top: 10px;
+    margin-left: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%;
+    /* margin: auto; */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+

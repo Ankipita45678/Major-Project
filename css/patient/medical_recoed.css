@@ -1,0 +1,132 @@
+
+
+/*---------------------------------------*/
+/*  ✅Timeline  Class */
+/*---------------------------------------*/
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+/* Timeline Line */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 60px;
+    width: 2px;
+    height: 100%;
+    background-color: #0000009e;
+}
+
+/* Small Circle at the Start of the Line */
+.timeline::after {
+    content: '';
+    position: absolute;
+    top: -10px;  /* Start of the line */
+    left: 55px; /* Align with the timeline */
+    width: 10px;
+    height: 10px;
+    background-color: #000;
+    border-radius: 50%;
+}
+
+/* Small Circle at the End of the Line */
+.timeline-end {
+    content: '';
+    position: absolute;
+    bottom: -8px; /* End of the line */
+    left: 55px; /* Align with the timeline */
+    width: 10px;
+    height: 10px;
+    background-color: #000000;
+    border-radius: 50%;
+}
+
+.timeline-content {
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.214);
+    background: linear-gradient(155deg, white 30%, #b9dee7 50%);
+}
+
+.timeline-content h3{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.timeline-content p{
+    font-family: 25px;
+    margin-top: 5px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;  /* Increased gap between dates */
+    padding-left: 110px;
+}
+
+.timeline-date {
+    position: absolute;
+    left: -100px;
+    width: 150px;
+    font-weight: bold;
+    text-align: right;
+    color: #011e3a;
+    margin-top: -10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.timeline-date span{
+    font-size: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.timeline-icon {
+    position: absolute;
+    left: 15px;
+    top: 10px;
+}
+
+.timeline-icon img {
+    margin-top: -10px;
+    margin-left: 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+.attachments {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.attachments a {
+    text-decoration: none;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+/* Operation images */
+.operation-images {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.operation-images img {
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

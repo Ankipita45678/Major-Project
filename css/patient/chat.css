@@ -1,0 +1,178 @@
+
+/* Container Chat Class // Container Chat Class // Container Chat Class */
+
+
+    .lobby{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: #e9f2ff6c;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        margin-top: 30px;
+        gap: 20px;
+    }
+    
+    .lobby-left {
+        flex: 1;
+    }
+    
+    .lobby-left h2 {
+        font-size: 48px;
+        margin-bottom: 10px;
+        color: #003366;
+    }
+    
+    .lobby-left p {
+        margin-bottom: 20px;
+        font-size: 18px;
+        color: #333;
+    }
+    
+    .lobby-left input {
+        padding: 12px;
+        font-size: 16px;
+        width: 300px;
+        margin-right: 10px;
+        border: 1px solid #aaa;
+        border-radius: 5px;
+        margin-bottom: 10px;
+    }
+    
+    .lobby-left button {
+        padding: 12px 20px;
+        font-size: 16px;
+        background-color: #003366;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    
+    .lobby-right {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .lobby-right img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+    
+
+
+
+
+
+
+
+.container_chat {
+    display: flex;
+    /* height: 100vh;  */
+}
+
+
+/* Chat Box Styling *//* Chat Box Styling */
+.chat-box {
+    flex-grow: 9;
+    background: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    border-right: 2px solid #ddd;
+    /* height: 68%; adjust this value as needed */
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(135deg, white 30%, #b9dee7 50%);
+}
+
+.chat-header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.chat-messages {
+    padding: 15px;
+    height: 350px;
+    overflow-y: auto;
+    background: #e1e4e5;
+}
+
+.chat-input {
+    display: flex;
+    padding: 10px;
+    background-color: white;
+    border-top: 1px solid #716c6c7e;
+}
+
+.chat-input input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.chat-input button {
+    padding: 10px;
+    margin-left: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Doctors List Section *//* Doctors List Section */
+.doctors-list {
+    width: 30%;
+    background: white;
+    padding: 20px;
+    /* overflow-y: auto; */
+    height: 68%;
+}
+
+.doctors-list h2 {
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.doctor {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.doctor:hover {
+    background: #f0f0f0;
+}
+
+.doctor img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.status {
+    font-size: 12px;
+    color: gray;
+}
+
+.online {
+    color: green;
+}
+
+.offline {
+    color: red;
+}

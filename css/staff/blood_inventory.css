@@ -1,0 +1,258 @@
+/* Flex container for blood management forms */
+body {
+
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+
+}
+
+
+.blood-management-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+}
+
+/* Adjust widths for side-by-side layout */
+.blood-form-section,
+.blood-request-section {
+    margin: 0;
+}
+
+/* Keeping Existing Styles */
+h1, h2 {
+    font-family: 'Roboto', sans-serif;
+    color: #6d0000;
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+}
+
+/* Section Styles *//* Section Styles *//* Section Styles *//* Section Styles */
+
+.blood-form-section {
+    padding: 40px;
+    width: 30%;
+    margin: 30px auto;
+    box-shadow: 0 0px 20px rgba(111, 0, 0, 0.43);
+    border-radius: 12px;
+    backdrop-filter: blur(8px); /* Applies the blur effect to the background */
+    background: #ffffffe0;
+    border-left: 3px solid #926462;
+}
+
+.blood-form-section h2 {
+    color: #4b0000;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.blood-form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #420400;
+}
+
+.blood-form-section input, .blood-form-section button {
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    color: #333333;
+    transition: all 0.3s ease;
+}
+
+.blood-form-section input:focus, .blood-form-section button:focus {
+    outline: none;
+    border-color: #03628e;
+    box-shadow: 0 0 5px rgba(3, 98, 142, 0.5);
+}
+
+.blood-form-section input {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.blood-form-section button {
+    background: #7a1613;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    width: fit-content;
+    margin: 0 auto;
+    transition: background 0.3s ease;
+}
+
+.blood-form-section button:hover {
+    background: #680300;
+    transform: translateY(-2px);
+}
+
+.blood-form-section input::placeholder {
+    color: #999;
+}
+
+/* Table Styling for Blood Inventory */
+#bloodInventoryTable {
+    margin-top: 40px;
+}
+
+#bloodInventoryTable table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#bloodInventoryTable th, #bloodInventoryTable td {
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    color: #003940;
+}
+
+#bloodInventoryTable th {
+    background-color: #005278;
+    color: #fff;
+    font-weight: bold;
+}
+
+#bloodInventoryTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#bloodInventoryTable tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Notification Styles */
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #218dbf;
+    color: #ffffff;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-weight: 500;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    opacity: 0.95;
+    transition: opacity 0.5s ease-in-out;
+    max-width: 400px;
+    text-align: center;
+}
+
+.notification.hidden {
+    display: none;
+}
+
+/* New Styling for Blood Request Section *//* New Styling for Blood Request Section *//* New Styling for Blood Request Section */
+.blood-request-section {
+    padding: 40px;
+    margin: 30px auto;
+    box-shadow: 0 0px 20px rgba(111, 0, 0, 0.367);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.6); /* Semi-transparent white background */
+    backdrop-filter: blur(8px); /* Applies the blur effect to the background */
+    border-left: 3px solid #680300;
+    position: relative; /* To ensure the backdrop-filter applies correctly */
+    width: max-content;
+}
+
+
+.blood-request-section h2 {
+    color: #450000;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.blood-request-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #420400;
+}
+
+.blood-request-section input, .blood-request-section select, .blood-request-section button {
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.blood-request-section input:focus, .blood-request-section select:focus, .blood-request-section button:focus {
+    outline: none;
+    border-color: #03628e;
+    box-shadow: 0 0 5px rgba(3, 98, 142, 0.5);
+}
+
+.blood-request-section input {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.blood-request-section select {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.blood-request-section button {
+    background: #b40600;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    width: fit-content;
+    margin: 0 auto;
+    transition: background 0.3s ease;
+}
+
+.blood-request-section button:hover {
+    background: #680300;
+    transform: translateY(-2px);
+}
+
+.blood-request-section input::placeholder {
+    color: #999;
+}
+
+/* Blood Requests Table Styling */
+#bloodRequestsTable {
+    margin-top: 40px;
+}
+
+#bloodRequestsTable table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#bloodRequestsTable th, #bloodRequestsTable td {
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    color: #003940;
+}
+
+#bloodRequestsTable th {
+    background-color: #680300;
+    color: #fff;
+    font-weight: bold;
+}
+
+#bloodRequestsTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#bloodRequestsTable tr:hover {
+    background-color: #f1f1f1;
+}

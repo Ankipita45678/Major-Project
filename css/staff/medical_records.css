@@ -1,0 +1,121 @@
+/* Global Reset */
+
+
+/* Message Area */
+.message-area {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 25px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  display: none;
+  z-index: 999;
+}
+
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Container Styling */
+.upload-container {
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 93, 105, 0.329);
+  width: 90%;
+  transition: all 0.3s ease-in-out;
+  backdrop-filter: blur(10px);
+  margin: 30px auto;
+}
+
+.upload-container h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #2b3238;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="file"],
+select {
+  padding: 12px 15px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  background-color: #fdfdfd;
+}
+
+input:focus,
+select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+input[readonly] {
+  background-color: #f4f6f8;
+  color: #555;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  background-color: #005658;
+  color: #fff;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin: 10px auto;
+  width: max-content;
+}
+
+button[type="submit"]:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+button[type="submit"]:disabled {
+  background-color: #aaaaaa;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .upload-container {
+      padding: 30px 20px;
+  }
+
+  .upload-container h2 {
+      font-size: 24px;
+  }
+}

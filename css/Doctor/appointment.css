@@ -1,0 +1,154 @@
+/* General Body and Page Layout */
+.join-button {
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.join-button:hover {
+    background-color: #45a049;
+}
+
+.container1 {
+    width: 100%;
+    margin: 30px auto;
+
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Header Styling */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+/* Date Picker */
+.date-input {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#appointment-date {
+    padding: 12px 15px;
+    font-size: 16px;
+    width: 250px;
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#appointment-date:focus {
+    border-color: #45a049;
+}
+
+/* Table Styling */
+/* Card-like Table Styling */
+/* Table Container */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 20px; /* space between rows to mimic card separation */
+    margin-top: 20px;
+}
+
+/* Table Header */
+table thead th {
+    background-color: #2d6e2e;
+    border-left: 2px solid #050505;
+    color: #fff;
+    font-weight: bold;
+    padding: 14px;
+    font-size: 15px;
+    text-align: left;
+    border: none;
+    vertical-align: middle; /* 👈 ensures vertical centering */
+    text-align: center;      /* 👈 optional: for horizontal center */
+}
+
+/* Table Rows as Cards */
+table tbody tr {
+    background-color: #ffe3e3;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    vertical-align: middle; /* 👈 ensures vertical centering */
+    text-align: center;      /* 👈 optional: for horizontal center */
+
+
+}
+
+table tbody tr:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Data Cells */
+table td {
+    padding: 5px;
+    border-left: 2px solid #f0d1d1;
+    /* border-radius: 5px 0 0 5px; */
+    font-size: 16px;
+    color: #272727;
+    vertical-align: middle;
+}
+
+/* Rounded Card Look */
+table tbody tr td:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+table tbody tr td:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+/* Profile Photo Styling */
+.profile-photo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #4CAF50;
+}
+
+/* Status Dropdown */
+select.status-dropdown {
+    padding: 8px 12px;
+    font-size: 14px;
+    width: 120px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #f8f8f8;
+    transition: border-color 0.3s ease;
+}
+
+select.status-dropdown:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+/* Highlight Online Appointments */
+tr.online-appointment {
+    border-left: 5px solid #2196F3;
+    background-color: #e9f5ff;
+}
+
+tr.online-appointment:hover {
+    background-color: #d9f0ff;
+}
+
+
+
+
+

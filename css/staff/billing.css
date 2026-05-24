@@ -1,0 +1,128 @@
+/* General Reset and Base */
+
+
+
+/* Title */
+
+
+/* Search Bar */
+#searchContainer {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    position: relative;
+    margin-top: 30px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1.5px solid #cbd5e0;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03);
+}
+
+#searchInput:focus {
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+    outline: none;
+}
+
+/* Suggestions dropdown (if reused later) */
+#suggestionsList {
+    list-style: none;
+    position: absolute;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #cbd5e0;
+    border-top: none;
+    max-height: 180px;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+#suggestionsList li {
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#suggestionsList li:hover {
+    background-color: #f1f5f9;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    table-layout: auto;
+}
+
+thead {
+    background-color: #231954;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 16px 20px;
+    font-size: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+}
+
+th {
+    font-weight: 600;
+    position: relative;
+}
+
+th.sortable {
+    cursor: pointer;
+}
+
+th.sortable::after {
+    content: " ⬍";
+    font-size: 11px;
+    color: #a0aec0;
+    margin-left: 8px;
+}
+
+tbody tr {
+    transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+tbody tr:hover {
+    background-color: #f7fafc;
+}
+
+tbody tr.highlight {
+    background-color: #fff3b0 !important;
+    animation: fadeHighlight 0.6s ease;
+}
+
+/* Animation */
+@keyframes fadeHighlight {
+    from {
+        background-color: #fffde7;
+    }
+    to {
+        background-color: #fff3b0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    th, td {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    #searchInput {
+        font-size: 14px;
+    }
+}

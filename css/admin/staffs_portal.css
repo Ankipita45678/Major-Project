@@ -1,0 +1,149 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+
+  }
+  
+  /* === COMMON CONTAINER STYLES === */
+  .form-container,
+  .crud-section {
+    background: #ffffff00;
+    padding: 32px;
+    border-radius: 14px;
+    margin:20px auto;
+    box-shadow: 0 0px 5px rgb(7, 197, 255);
+    border: 1px solid #e5e7eb;
+    width: 100%;
+  }
+  
+  /* === HEADINGS === */
+  h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #00414d;
+
+    margin-bottom: 15px;
+  }
+  
+  /* === FORM LAYOUT === */
+  form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px 24px;
+  }
+  
+  form#addDeptForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  
+  /* === INPUTS === */
+  label {
+    font-size: 16px;
+    display: block;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 8px;
+  }
+  
+  input,
+  textarea,
+  select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    background-color: #f9fafb;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  input:focus,
+  textarea:focus,
+  select:focus {
+    border-color: #2563eb;
+    background-color: #ffffff;
+    outline: none;
+  }
+  
+  /* === BUTTONS === */
+  button {
+    padding: 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button[type="submit"] {
+    background-color: #2563eb;
+    color: #ffffff;
+  }
+  
+  button[type="submit"]:hover {
+    background-color: #1e40af;
+  }
+  
+  button.delete-btn {
+    background-color: #ef4444;
+    color: #fff;
+  }
+  
+  button.delete-btn:hover {
+    background-color: #dc2626;
+  }
+  
+  /* === TABLES === */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff09;
+    font-size: 14px;
+  }
+  
+  thead {
+    background-color: #00495c;
+  }
+  
+  thead th {
+    padding: 14px;
+    text-align: center; /* <-- Changed from left to center */
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 8px;
+  }
+  
+  tbody td {
+    padding: 5px;
+    font-size: 14.5px;
+    color: #202730;
+    border-bottom: 1px solid #f1f5f9;
+    text-align: center; /* <-- Add this */
+  }
+  
+  
+  tbody tr {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  tbody tr:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0px 8px rgba(5, 220, 235, 0.555);
+  }
+  
+  
+  .actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+ 

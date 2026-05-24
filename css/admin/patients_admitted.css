@@ -1,0 +1,234 @@
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.container1 {
+    width: 100%;
+    margin: 40px auto;
+}
+
+/* --- TOP SECTION: PIE CHART + PATIENT DETAILS SIDE BY SIDE --- */
+.top-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+/* Pie Chart Box */
+#pieChartContainer {
+    flex: 1 1 45%;
+    padding: 30px;
+    background-color: #f4f4f473;
+    border-radius: 0 20%;
+    box-shadow: 0 4px 10px #00b5e780;
+    max-width: 30%;
+}
+
+/* Patient Details Box */
+#patientDetailsSection {
+    flex: 1 1 50%;
+    background-color: #f4f4f477;
+    padding: 20px;
+    border-radius: 80px 0;
+    box-shadow: 0 4px 10px #00b5e780;
+}
+
+#patientDetailsSection h2 {
+    font-size: 13px;
+    margin-bottom: 10px;
+    color: #0f8d82;
+}
+
+#patientDetailsSection label {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#patientDetailsSection input {
+    padding: 8px 10px;
+    font-size: 15px;
+    width: 180px;
+    margin: 10px 10px 0 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#patientDetailsSection button {
+    padding: 9px 16px;
+    background-color: #004943;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#patientDetailsSection button:hover {
+    background-color: #2f9ec9;
+}
+
+#patientInfo {
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#patientInfo p {
+    margin: 6px 0;
+}
+
+
+
+
+.patient-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 20px;
+    border-left: 3px solid #00c5fc;
+    border-radius: 0 0 15px 0;
+    background: #fafafa16;
+    margin-top: 20px;
+}
+
+.patient-details table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 15px;
+}
+
+.patient-details td {
+    padding: 5px;
+    vertical-align: top;
+}
+
+.patient-details tr:last-child td {
+    border-bottom: none;
+}
+
+.patient-photo-wrapper {
+    min-width: 200px;
+}
+
+.patient-photo {
+    width: auto;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #ababab;
+}
+
+.no-photo {
+    width: 150px;
+    height: 150px;
+    background-color: #4b4b4b;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #ffffff;
+    border: 1px dashed #6d5050;
+}
+
+
+
+
+.table-container {
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff38;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px #00b5e780;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Table styling */
+#minimalPatientsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+#minimalPatientsTable thead {
+    background-color: #00282b;
+    color: white;
+}
+
+#minimalPatientsTable td {
+    padding: 1px 5px;
+    text-align: center;
+    background: linear-gradient(to bottom, #eeeef7, #e6e6e6); /* Indigo to Blue gradient from top to bottom */
+    border-bottom: 1px solid #acacac;
+}
+#minimalPatientsTable tr:hover td {
+    background: linear-gradient(to bottom, #004464, #003542);
+    color: white;
+    border: none;
+    box-shadow: 0 0 15px #005244a6;
+}
+
+
+#minimalPatientsTable th{
+    padding: 10px 5px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+/* Profile photo styling */
+.circular-photo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Responsive behavior */
+@media screen and (max-width: 768px) {
+    #minimalPatientsTable th,
+    #minimalPatientsTable td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .circular-photo {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* Search input styling */
+#patientSearchInput {
+    width: 300px;
+    padding: 10px 12px;
+    margin: 15px auto; /* center horizontally */
+    display: block;     /* required for margin auto to work */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+
+.circular-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.no-image {
+    background: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,128 @@
+Reset & Base Styles
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(to right, #e0f2f1, #ffffff);
+    min-height: 100vh;
+    padding: 2rem;
+    color: #333;
+  }
+  
+  /* Container Styling */
+  .doctor-container {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Title */
+  .title {
+    text-align: center;
+    font-size: 2rem;
+    color: #00695c;
+    margin-bottom: 1rem;
+  }
+  
+  /* Status */
+  .status {
+    text-align: center;
+    color: #004d40;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Video Layout */
+  .videos {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .videos div {
+    width: 48%;
+    text-align: center;
+  }
+  
+  .videos h4 {
+    margin-bottom: 0.5rem;
+    color: #00796b;
+  }
+  
+  video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #009688;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* Request List */
+  h3 {
+    color: #00796b;
+    margin-bottom: 1rem;
+  }
+  
+  .request-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .request-list li {
+    background: #e0f7fa;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #009688;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  .request-list button {
+    background-color: #00796b;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+  }
+  
+  .request-list button:hover {
+    background-color: #004d40;
+  }
+
+  #connectButton {
+    display: inline-block;
+    background: linear-gradient(to right, #26a69a, #00897b);
+    color: white;
+    font-size: 1.1rem;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  #connectButton:hover {
+    background: linear-gradient(to right, #00796b, #004d40);
+    transform: translateY(-2px);
+  }
+  
+  #connectButton:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  

@@ -1,0 +1,422 @@
+/* ✅ Reset & Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+/* ✅ Prevents navbar from overlapping */
+body {
+    overflow-x: hidden;
+    padding-top: 0px;  /* Adjust based on the navbar height */
+}
+
+/* ✅ Header Section */
+header {
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: white;
+}
+
+
+/* ✅ Top Bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, white 30%, #b9dee7 50%);
+    padding: 15px 20px;
+    height: 70px;
+}
+
+/* ✅ Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+}
+
+/* ✅ Contact Info */
+.contact-info {
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.contact-info i {
+    margin-right: 8px;
+    color: #1abc9c;
+}
+
+/* ✅ Quote Button */
+.quote-btn {
+    background: #036f7b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quote-btn:hover {
+    background: #001612;
+}
+
+/* ✅ Navbar Container */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 15px 30px;
+    border-top: 1px solid #ddd;
+    height: 45px;
+}
+
+/* ✅ Navbar Menu */
+.navbar {
+    flex: 1;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: #07224C;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #1abc9c;
+}
+
+/* Tooltip for collapsed sidebar links */
+.sidebar.collapsed nav ul li a {
+    position: relative;
+    justify-content: center;
+    padding: 12px;
+}
+
+.sidebar.collapsed nav ul li a span {
+    display: none;
+}
+
+.sidebar.collapsed nav ul li a::after {
+    content: attr(data-label);
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    margin-left: 10px;
+    z-index: 100;
+    font-size: 14px;
+}
+
+.sidebar.collapsed nav ul li a:hover::after {
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+/* ✅ Search Container */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* ✅ Search Icon */
+.search-icon {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    color: #1abc9c;
+    padding: 10px;
+}
+
+/* ✅ Search Bar */
+.search-bar {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 2px solid #1abc9c;
+    border-radius: 30px;
+    padding: 10px;
+    width: 220px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+/* ✅ Show Search Bar on Active */
+.search-bar.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ✅ Input Field */
+.search-bar input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    flex: 1;
+    padding: 5px;
+}
+
+/* ✅ Search Button */
+.search-btn {
+    background: #1abc9c;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    background: #17a589;
+}
+
+/* ✅ Social Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #555;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #1abc9c;
+}
+
+
+
+.footer {
+    background: linear-gradient(135deg, #00485a 30%, #007377   50%);
+    padding: 20px 0;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+.footer-tagline {
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-tagline-text {
+    font-size: 45px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.footer-container {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 50px;
+}
+
+.logo-col {
+    max-width: 250px;
+    margin-right: 140px;
+}
+
+.footer-logo {
+    height: 28%;
+    width:auto;
+}
+
+.footer-address {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.footer-title {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: #9cfcff;
+}
+
+.footer-title.center {
+    text-align: center;
+    padding-bottom: 5px;
+    color: #ffffff;
+}
+
+.footer-text {
+    font-size: 16px;
+    color: #fcfcfc;
+    margin-bottom: 5px;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-list li {
+    margin-bottom: 10px;
+}
+
+.footer-list li a {
+    color: #ececec;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-list li a:hover {
+    color: #fff;
+}
+
+.newsletter-col {
+    background: linear-gradient(45deg, #0098be, #006b5d);
+    padding: 20px;
+    border-radius: 50px 0 50px 0;
+    color: #c0c0c0;
+    border: 6px solid #ffffff;
+}
+
+.newsletter-col form {
+    display: flex;
+    flex-direction: column;
+}
+
+.newsletter-col input {
+    padding: 12px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #333;
+}
+
+.newsletter-col button {
+    padding: 5px;
+    background-color: #004e61;
+    width: 100px;
+    align-self: center;
+    border: 5px solid white;
+    color: #ffffff;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.newsletter-col button:hover {
+    background-color: #001d49;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 30px;
+}
+
+.footer-bottom-text {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-bottom-links {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+.footer-bottom-links li {
+    margin-left: 20px;
+}
+
+.footer-bottom-links li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-bottom-links li a:hover {
+    color: #fff;
+}
+
+.social-links a {
+    margin: 0 10px;
+}
+
+.social-icon {
+    width: 24px;
+    height: auto;
+    transition: transform 0.3s;
+    filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
+}
+
+
+.social-links a:hover .social-icon {
+    transform: scale(1.2);
+}

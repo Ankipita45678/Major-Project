@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>homepage</title>
+    
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+        <!-- Icons -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" crossorigin="anonymous">
+    
+        <!-- CSS Files Used -->
+        <link rel="stylesheet" href="../css/header_footer.css">
+        <link rel="stylesheet" href="../css/swiper.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/bloodbank.css">
+    
+        <!-- Swiper JS (Required for article slider functionality) -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@5.4.5/js/swiper.min.js"></script>
+    
+        <!-- Font Awesome JS (for like button icons) -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" crossorigin="anonymous"></script>
+
+<!-- Header Section -->
+    <header>
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="logo">
+                <img src="../images/logo.jpg" alt="Logo">
+                <!-- <span>LABOREX</span> -->
+            </div>
+            <div class="contact-info">
+                <span><i class="fas fa-envelope"></i> medispheree@gmail.com</span>
+                <span><i class="fas fa-map-marker-alt"></i> Kolkata, India</span>
+            </div>
+            <a href="login.html"> <button class="quote-btn">Login</button></a>
+        </div>
+
+        <!-- Navigation Bar -->
+        <div class="nav-container">
+            <nav class="navbar">
+                <ul>
+                        <li><a href="homepage.html">Home</a></li>
+                        <li><a href="about-us.html">About us </a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="bloodbank.html">Blood Bank</a></li>
+                        <li><a href="ambulance.html">Ambulance</a></li>
+                    </ul>
+            </nav>
+
+
+
+            <!-- Social Icons -->
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </header>
+
+</head>
+<body>
+    <!-- Articles Section (Slider) -->
+    <section id="articles" class="section-articles">
+      <div class="container">
+        <div class="section-header d-flex justify-content-between align-items-center">
+          <h2>Articles</h2>
+          <div class="swiper-controls">
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+  
+        <div class="swiper articles-swiper">
+          <div class="swiper-wrapper">
+            <!-- Slide -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image position-relative">
+                  <img src="../images/p3.jpg" alt="Blood Types" />
+                  <button class="like-btn"><i class="fas fa-heart"></i></button>
+                </div>
+                <div class="card-body">
+                  <h4>Blood Types</h4>
+                  <p>Understand different blood types and how they save lives through precise matches.</p>
+                  <button onclick="location.href='article.html'" class="btn">Details</button>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Slide -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image position-relative">
+                  <img src="../images/p4.jpg" alt="Donations Benefits" />
+                  <button class="like-btn"><i class="fas fa-heart"></i></button>
+                </div>
+                <div class="card-body">
+                  <h4>Donations Benefits</h4>
+                  <p>Blood donation may reduce risks of heart disease and supports public health.</p>
+                  <button onclick="location.href='article.html'" class="btn">Details</button>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Slide -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image position-relative">
+                  <img src="../images/p1.jpg" alt="Disease Protection" />
+                  <button class="like-btn"><i class="fas fa-heart"></i></button>
+                </div>
+                <div class="card-body">
+                  <h4>Disease Protection</h4>
+                  <p>See how regular donation helps detect issues early and benefits the community.</p>
+                  <button onclick="location.href='article.html'" class="btn">Details</button>
+                </div>
+              </div>
+            </div>
+  
+            <!-- Slide -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image position-relative">
+                  <img src="../images/p5.jpg" alt="How to Donate?" />
+                  <button class="like-btn"><i class="fas fa-heart"></i></button>
+                </div>
+                <div class="card-body">
+                  <h4>How To Donate?</h4>
+                  <p>A simple, clear guide from registration to recovery after donation.</p>
+                  <button onclick="location.href='article.html'" class="btn">Details</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <br><br>
+    <!-- Guide Section -->
+    <section id="guide" class="section-guide text-center py-5 bg-light">
+        <div class="container">
+          <h2>Need Blood Urgently?</h2>
+          <p>If you or someone you know needs blood, don’t wait. Call our 24/7 support line now and get immediate assistance.</p>
+          <h3>Emergency Helpline</h3>
+          <button onclick="window.location.href='tel:+911234567890'" class="btn btn-outline-dark mt-2">Call Now: +91 12345 67890</button>
+        </div>
+      </section>
+      
+      <br><br>
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-testimonials py-5">
+      <div class="container">
+        <h2 class="text-center mb-5">What Our Donors Say</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <div class="testimonial bg-white p-4 shadow rounded">
+              <h4>Jason Bourne</h4>
+              <p>"Donating blood is rewarding. It’s about saving lives and giving back."</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="testimonial bg-white p-4 shadow rounded">
+              <h4>Ethan Hunt</h4>
+              <p>"It’s a small effort that brings a huge impact. Everyone should try it."</p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="testimonial bg-white p-4 shadow rounded">
+              <h4>James Bond</h4>
+              <p>"The feeling of helping others through donation is unmatched."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Botpress Chat Integration -->
+    <script src="https://cdn.botpress.cloud/webchat/v3.0/inject.js" defer></script>
+    <script src="https://files.bpcontent.cloud/2025/05/12/17/20250512173912-WD9A45LB.js" defer></script>
+  
+    <!-- Swiper JS & Init -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script>
+      new Swiper('.articles-swiper', {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 20,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: 2
+          },
+          1024: {
+            slidesPerView: 3
+          }
+        }
+      });
+    </script>
+  
+
+
+.<!-- FOOTER SECTION -->
+<footer class="footer">
+  <div class="footer-tagline">
+      <div class="footer-tagline-text">Enjoy Life Stress-Free, Medispheree Has You Covered!</div>
+  </div>
+
+  <div class="footer-container">
+      <div class="footer-row">
+
+          <div class="footer-col logo-col">
+              <img src="../images/logo-removebg-preview.png" alt="medispheree Logo" class="footer-logo" />
+              <div class="footer-address">
+                  124, 60, Basanta Lal Saha Rd, Tara Park, Behala, Kolkata, West Bengal 700053
+              </div>
+          </div>
+
+          <div class="footer-col">
+              <div class="footer-title">Quick Links</div>
+              <ul class="footer-list">
+                  <li><a href="homepage.html">Home</a></li>
+                  <li><a href="about-us.html">About Us</a></li>
+                  <li><a href="contact.html">Contact Us</a></li>
+                  <li><a href="#">Terms & Condition</a></li>
+                  <li><a href="ambulance.html">Ambulance</a></li>
+              </ul>
+          </div>
+
+          <div class="footer-col">
+              <div class="footer-title">Our Services</div>
+              <ul class="footer-list">
+                  <li><a href="#">24×7 Medicine</a></li>
+                  <li><a href="#">Blood Support</a></li>
+                  <li><a href="#">Ambulance</a></li>
+                  <li><a href="#">Home Care</a></li>
+                  <li><a href="#">E-Consultation</a></li>
+              </ul>
+          </div>
+          
+          
+
+          <div class="footer-col newsletter-col">
+              <div class="footer-title center">Subscribe Our Newsletter</div>
+              <div class="footer-text">Enter your email and we will send you newsletters.</div>
+              <form id="newsletterForm">
+                  <input type="text" name="name" placeholder="Your Name" required />
+                  <input type="email" name="email" placeholder="Your Email" required />
+                  <button type="submit">Subscribe</button>
+              </form>
+          </div>
+
+      </div>
+
+      <div class="footer-bottom">
+          <div class="social-links">
+              <a href="https://www.facebook.com" target="_blank">
+                  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/facebook.svg" alt="Facebook" class="social-icon">
+              </a>
+              <a href="https://www.twitter.com" target="_blank">
+                  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg" alt="Twitter" class="social-icon">
+              </a>
+              <a href="https://www.instagram.com" target="_blank">
+                  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram" class="social-icon">
+              </a>
+              <a href="https://www.youtube.com" target="_blank">
+                  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/youtube.svg" alt="YouTube" class="social-icon">
+              </a>
+          </div>
+
+          <div class="footer-bottom-text">Copyright © 2024 medispheree</div>
+          <ul class="footer-bottom-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms and Conditions</a></li>
+          </ul>
+      </div>
+  </div>
+</footer>
+
+
+  </body>
+  
+  
+</html>

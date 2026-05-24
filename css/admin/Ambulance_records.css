@@ -1,0 +1,136 @@
+
+main {
+    max-width: 100%;
+}
+
+/* ==== Sections ==== */
+
+.status-section.available {
+    background: #f5fafc;
+    border-left: 8px solid #0284c7;
+}
+
+.status-section.dispatched {
+    background: #ffffff;
+    border-left: 8px solid #dc2626;
+}
+
+.status-section.maintenance {
+    background: #fafafa;
+    border-left: 8px solid #f59e0b;
+}
+
+.status-section {
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
+    border: 1px solid #e5e7eb;
+    transition: transform 0.3s ease;
+}
+
+.status-section:hover {
+    transform: translateY(-2px);
+}
+
+/* ==== Section Titles ==== */
+
+.section-title-available {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #0284c7;
+    border-left: 6px solid #0284c7;
+    border-radius: 5px;
+    padding-left: 12px;
+}
+
+.section-title-dispatched {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #b91c1c;
+    border-left: 6px solid #dc2626;
+    border-radius: 5px;
+    padding-left: 12px;
+}
+
+.section-title-maintenance {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #b45309;
+    border-left: 6px solid #f59e0b;
+    border-radius: 5px;
+    padding-left: 12px;
+}
+
+/* ==== Table Styling ==== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 0 0 1px #e5e7eb;
+}
+
+/* Individual header stylings for control */
+
+thead th.available-th {
+    background-color: #bae6fd;
+    color: #0c4a6e;
+}
+
+thead th.dispatched-th {
+    background-color: #fecaca;
+    color: #7f1d1d;
+}
+
+thead th.maintenance-th {
+    background-color: #fef3c7;
+    color: #78350f;
+}
+
+/* Shared header style */
+
+thead th {
+    padding: 16px 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Table Body */
+
+tbody td {
+    padding: 14px 12px;
+    font-size: 0.93rem;
+    color: #4b5563;
+    border-bottom: 1px solid #f3f4f6;
+    vertical-align: top;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+td:nth-child(1), td:nth-child(2) {
+    font-weight: 500;
+    color: #111827;
+}
+
+td:nth-child(4) {
+    font-weight: 600;
+    color: #1d4ed8;
+    text-transform: capitalize;
+}
+
+

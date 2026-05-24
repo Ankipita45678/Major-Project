@@ -1,0 +1,206 @@
+/* ========== Base Container ========== */
+#bed-allocation-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff00;
+    border-radius: 1rem;
+    box-shadow: 0 8px 30px rgba(3, 0, 34, 0.096);
+    padding: 2.5rem;
+    max-width: 100%;
+    color: #111827;
+    line-height: 1.5;
+    margin-top: 15px;
+}
+
+/* ========== Section Headings ========== */
+#bed-allocation-container h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3614ca;
+    border-left: 4px solid #3614ca;
+    padding-left: 0.75rem;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
+
+/* ========== Inputs & Selects ========== */
+#bed-allocation-container input[type="text"],
+#bed-allocation-container select {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    font-size: 0.95rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    background-color: #f9fafb;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#bed-allocation-container input:focus,
+#bed-allocation-container select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* ========== Label Styling ========== */
+#bed-allocation-container label {
+    font-size: 15px;
+    font-weight: 500;
+    color: #374151;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========== Buttons Styling ========== */
+#bed-allocation-container button {
+    padding: 0.55rem 1.25rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#fetch-patient-btn {
+    background-color: #013fc5;
+    color: white;
+}
+
+#fetch-patient-btn:hover {
+    background-color: #1e40af;
+    transform: scale(1.02);
+}
+
+#assign-bed-btn {
+    background-color: #004242;
+    color: white;
+    margin-top: 15px;
+}
+
+#assign-bed-btn:hover {
+    background-color: #001b64;
+    transform: scale(1.02);
+}
+
+#search-record-btn {
+    background-color: #6366f1;
+    color: white;
+    margin-left: 10px;
+}
+
+#search-record-btn:hover {
+    background-color: #4f46e5;
+    transform: scale(1.02);
+}
+
+/* ========== Grid Layouts ========== */
+.grid {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* ========== Flex Controls ========== */
+.flex {
+    display: flex;
+    gap: 1rem;
+}
+
+
+
+/* ========== Patient Record Display Box ========== */
+#patient-full-record {
+    background-color: #14263838;
+    border: 2px solid #021f6d3d;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95rem;
+    margin-top: 10px;
+
+}
+
+/* ========== Status Message ========== */
+#status-message {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #dc2626;
+}
+
+
+
+#patient-full-record .record-section {
+    margin-bottom: 2rem;
+}
+
+#patient-full-record .record-section h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #1f2937;
+}
+
+#patient-full-record table {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#patient-full-record th,
+#patient-full-record td {
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+}
+
+#patient-full-record th {
+    background-color: #f3f4f6;
+    font-weight: 600;
+    color: #111827;
+    text-transform: capitalize;
+}
+
+#patient-full-record td {
+    background-color: #ffffff;
+}
+
+
+
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 16px 26px;
+    min-width: 320px;
+    max-width: 520px;
+    background: #ffffff;
+    border-left: 6px solid #3b82f6;
+    color: #1f2937;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    font-family: 'Inter', sans-serif;
+    animation: slideDown 0.4s ease;
+    z-index: 9999;
+}
+
+.notification.success {
+    border-color: #10b981;
+}
+
+.notification.error {
+    border-color: #ef4444;
+}
+
+.notification.info {
+    border-color: #3b82f6;
+}
+
+@keyframes slideDown {
+    from { top: 0; opacity: 0; }
+    to { top: 20px; opacity: 1; }
+}
